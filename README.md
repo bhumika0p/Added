@@ -1,0 +1,2 @@
+# Added
+Thought Entry
