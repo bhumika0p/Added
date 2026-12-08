@@ -1,6 +1,6 @@
 # Added
-Thought Entry
-From Seeking Validation to Self-Respect
+**From Seeking Validation to Self-Respect**
+
 I once placed others before myself,
 Hoping my presence held some worth.
 But silence revealed what words concealed
